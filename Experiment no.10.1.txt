@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+int main()
+{
+    int n, i, qty;
+    char item[50];
+    float price, total, grandTotal = 0;
+
+    printf("SUPERMARKET BILLING SYSTEM\n");
+
+    printf("Enter number of items: ");
+    scanf("%d", &n);
+
+    printf("\n----- BILL DETAILS -----\n");
+
+    for(i = 1; i <= n; i++)
+    {
+        printf("\nEnter item name: ");
+        scanf("%s", item);
+
+        printf("Enter quantity: ");
+        scanf("%d", &qty);
+
+        printf("Enter price: ");
+        scanf("%f", &price);
+
+        total = qty * price;
+        grandTotal = grandTotal + total;
+
+        printf("Item: %s", item);
+        printf("\nAmount: %.2f\n", total);
+    }
+
+    printf("\n-------------------------");
+    printf("\nGrand Total = Rs. %.2f", grandTotal);
+    printf("\n-------------------------");
+
+    printf("\nThank you! Visit Again.");
+
+    return 0;
+}
